@@ -1,1 +1,3 @@
-# EduQuest_Workspace
+# eduquest
+
+A new Flutter project.
